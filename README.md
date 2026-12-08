@@ -3,7 +3,7 @@
 Short description of what this project does.
 
 ## Features
-
+--
 - Feature one
 - Feature two
 
